@@ -1,8 +1,8 @@
-# ChatPrism
+# Minecraft Chat Color Generator · ChatPrism
 
 **Generate colored Minecraft text for MiniMessage or legacy RGB plugins.**
 
-[Download ZIP](https://github.com/vbqu/ChatPrism/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
+[Download ZIP](https://github.com/vbqu/minecraft-chat-color-generator/archive/refs/heads/main.zip) · by [vbqu](https://github.com/vbqu) · [MIT](LICENSE)
 
 ![ChatPrism with the built-in example](preview.png)
 
